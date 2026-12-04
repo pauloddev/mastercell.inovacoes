@@ -796,3 +796,9 @@ h3{font-size:22px;font-weight:700}
 /* logo à esquerda, ações sempre encostadas à direita */
 .header .brand{margin-right:auto}
 .header .btn--sm{margin-left:0}
+
+/* foto principal das CEOs 35% menor */
+.duo .ceo__ring{width:53%}
+.duo .ceo__plate{left:0;width:53%;box-sizing:border-box;padding:10px 8px;text-align:center}
+.duo .ceo__plate b{font-size:16px}
+.duo .ceo__plate small{font-size:12px}
