@@ -128,12 +128,12 @@
     });
   }
 
-  // Aberto agora? (UTC-4, horário do Amazonas): todos os dias, 09:00 às 18:00
+  // Aberto agora? (UTC-4, horário do Amazonas): segunda a sábado, 07:30 às 17:30
   var status = $("#status");
   if (status) {
     var now = new Date(Date.now() + (new Date().getTimezoneOffset() - 240) * 60000);
     var d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
-    var h = [540, 1080];
+    var h = d >= 1 && d <= 6 ? [450, 1050] : null;
     $$(".hours tr").forEach(function (tr) {
       if (tr.dataset.days.split(",").indexOf(String(d)) > -1) tr.classList.add("is-today");
     });
@@ -153,7 +153,7 @@
     var load = function () {
       if (mf.firstChild) return;
       var f = document.createElement("iframe");
-      f.src = mf.dataset.src; f.loading = "lazy"; f.title = "Mapa da Master Cell Inovações, Morcy Barroso, próximo ao Hotel Ytala";
+      f.src = mf.dataset.src; f.loading = "lazy"; f.title = "Mapa da Master Cell Inovações, Rua Edmar Herculano, Centro";
       f.referrerPolicy = "no-referrer-when-downgrade";
       mf.appendChild(f);
     };
