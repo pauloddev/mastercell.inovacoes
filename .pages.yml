@@ -1,0 +1,1732 @@
+# Painel do Pages CMS (https://app.pagescms.org). Gerado por scripts/dev/gen_pages_yml.py
+media:
+- name: fotos
+  label: Fotos
+  input: assets/fotos
+  output: /assets/fotos
+  extensions:
+  - webp
+  - jpg
+  - jpeg
+  - png
+- name: imagens
+  label: Logos e imagens do site
+  input: assets/img
+  output: /assets/img
+  extensions:
+  - webp
+  - jpg
+  - jpeg
+  - png
+  - svg
+- name: videos
+  label: Vídeos
+  input: assets/video
+  output: /assets/video
+  extensions:
+  - mp4
+  - webm
+  - webp
+  - jpg
+  - jpeg
+  - png
+content:
+- name: pagina
+  label: Página inicial (seções, menu e rodapé)
+  type: file
+  path: content/pagina.json
+  format: json
+  fields:
+  - name: topo
+    label: Topo do site
+    type: object
+    fields:
+    - name: botao
+      label: Botão do topo e do menu do celular
+      type: object
+      fields:
+      - name: texto
+        label: Texto do botão
+        type: string
+      - name: icone
+        label: Ícone
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: acao
+        label: O que o botão faz
+        type: select
+        options:
+          values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de reparo'},
+            {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps, label: Google Maps},
+            {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+        default: whatsapp_geral
+      - name: url
+        label: Link (só se escolher "Outro link")
+        type: string
+        description: 'Ex.: https://... ou #contato'
+      - name: estilo
+        label: Estilo
+        type: select
+        options:
+          values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+        default: padrao
+  - name: menu
+    label: Menu
+    type: object
+    description: Arraste para reordenar.
+    fields:
+    - name: texto
+      label: Nome no menu do celular
+      type: string
+    - name: link
+      label: Link da seção
+      type: string
+      description: 'Ex.: #celulares (use a âncora da seção)'
+    - name: texto_barra
+      label: Nome na barra do topo (deixe vazio para só aparecer no menu do celular)
+      type: string
+    list: true
+  - name: secoes
+    label: Seções da página (arraste para mudar a ordem)
+    type: block
+    list: true
+    blockKey: tipo
+    blocks:
+    - name: hero
+      label: Início (topo da página)
+      fields:
+      - name: id
+        label: Âncora
+        type: string
+      - name: eyebrow_prefixo
+        label: 'Chamada pequena: início (some no celular)'
+        type: string
+      - name: eyebrow
+        label: Chamada pequena
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: titulo_linha2
+        label: 'Título: segunda linha (dourada)'
+        type: string
+      - name: subtitulo
+        label: Subtítulo
+        type: text
+        description: Use **negrito**.
+      - name: botoes
+        label: Botões
+        type: object
+        description: Arraste para mudar a ordem. Use o lixo para excluir.
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+      - name: selos
+        label: Selos (3 diferenciais)
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: negrito
+          label: Palavra em negrito
+          type: string
+        - name: texto
+          label: Resto do texto
+          type: string
+        list: true
+      - name: mostrar_painel
+        label: Mostrar o painel de diagnóstico (lado direito)
+        type: boolean
+        default: true
+      - name: painel
+        label: Painel de diagnóstico
+        type: object
+        fields:
+        - name: titulo
+          label: Título do painel
+          type: string
+        - name: etiqueta
+          label: Etiqueta (canto)
+          type: string
+        - name: linhas
+          label: Linhas de teste
+          type: object
+          fields:
+          - name: rotulo
+            label: Item
+            type: string
+          - name: status
+            label: Resultado
+            type: string
+          list: true
+        - name: status_rotulo
+          label: Rótulo do status
+          type: string
+        - name: status_valor
+          label: Valor do status
+          type: string
+    - name: faixa
+      label: Faixa rolante de palavras
+      fields:
+      - name: itens
+        label: Palavras da faixa
+        type: string
+        list: true
+    - name: cartoes
+      label: Cartões de atendimento rápido
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: cartoes
+        label: Cartões
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: string
+        - name: rotulo
+          label: 'Texto do link (ex.: Chamar no WhatsApp)'
+          type: string
+        - name: acao
+          label: Para onde vai
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+        list: true
+    - name: video
+      label: Destaque com vídeo
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: video
+        label: Vídeo (mp4)
+        type: file
+        options:
+          media: videos
+          extensions:
+          - mp4
+          - webm
+      - name: capa
+        label: Imagem de capa do vídeo
+        type: image
+        options:
+          media: videos
+      - name: descricao_video
+        label: Descrição do vídeo (acessibilidade)
+        type: string
+      - name: etiqueta_ao_vivo
+        label: 'Etiqueta do vídeo (ex.: Ao vivo da loja)'
+        type: string
+      - name: etiqueta_tema
+        label: 'Etiqueta do tema (ex.: Capinhas)'
+        type: string
+      - name: texto_ativar_som
+        label: Texto do botão "ativar som"
+        type: string
+      - name: texto_desativar_som
+        label: Texto do botão "desativar som"
+        type: string
+      - name: eyebrow
+        label: Chamada pequena
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: destaque
+        label: Parte do título em dourado
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+        description: Use **negrito**.
+      - name: botoes
+        label: Botões
+        type: object
+        description: Arraste para mudar a ordem. Use o lixo para excluir.
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+    - name: assistencia
+      label: Assistência técnica (foto + lista de serviços)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: imagem
+        label: Foto
+        type: image
+        options:
+          media: fotos
+      - name: alt
+        label: Descrição da foto
+        type: string
+      - name: foco
+        label: Parte da foto que aparece (foco)
+        type: select
+        description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+        options:
+          values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {value: 50%
+                55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50% 90%, label: Quase
+                base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100% 50%, label: Direita}]
+        default: 50% 50%
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: servicos
+        label: Serviços
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: titulo
+          label: Serviço
+          type: string
+        list: true
+      - name: botao
+        label: Botão
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+      - name: nota
+        label: Frase embaixo do botão
+        type: string
+    - name: foto_texto
+      label: Foto + texto (com vitrine opcional)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: imagem
+        label: Foto principal
+        type: image
+        options:
+          media: fotos
+      - name: alt
+        label: Descrição da foto
+        type: string
+      - name: foco
+        label: Parte da foto que aparece (foco)
+        type: select
+        description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+        options:
+          values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {value: 50%
+                55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50% 90%, label: Quase
+                base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100% 50%, label: Direita}]
+        default: 50% 50%
+      - name: selo_icone
+        label: Ícone do selo sobre a foto
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: selo_texto
+        label: Selo sobre a foto (deixe vazio para não mostrar)
+        type: string
+      - name: eyebrow
+        label: Chamada pequena
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: destaque
+        label: Parte do título em dourado
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+        description: Use **negrito**.
+      - name: checks
+        label: Lista de itens com ✓
+        type: string
+        description: Use **negrito** em palavras-chave.
+        list: true
+      - name: botao
+        label: Botão
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+      - name: vitrine_titulo
+        label: Título da vitrine (deixe vazio para não ter)
+        type: string
+      - name: vitrine_destaque
+        label: 'Vitrine: parte em dourado'
+        type: string
+      - name: vitrine
+        label: Fotos da vitrine
+        type: object
+        description: 'Adicione, mova ou exclua fotos. Qualquer proporção: o site enquadra tudo em 4:5 automaticamente.'
+        fields:
+        - name: imagem
+          label: Foto
+          type: image
+          options:
+            media: fotos
+        - name: alt
+          label: Descrição da foto (acessibilidade e Google)
+          type: string
+        - name: foco
+          label: Parte da foto que aparece (foco)
+          type: select
+          description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+          options:
+            values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                  acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {
+                value: 50% 55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50%
+                  90%, label: Quase base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100%
+                  50%, label: Direita}]
+          default: 50% 50%
+        list: true
+      - name: botao_vitrine
+        label: Botão abaixo da vitrine
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+      - name: nota_vitrine
+        label: Frase abaixo do botão da vitrine
+        type: string
+    - name: galeria
+      label: Galeria de fotos (vitrine, clientes ou carrossel)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: estilo
+        label: Aparência
+        type: select
+        options:
+          values: [{value: vitrine, label: Vitrine em grade}, {value: clientes, label: Grade de clientes (com legenda)}, {value: carrossel, label: Carrossel que desliza}]
+        default: vitrine
+      - name: colunas
+        label: Colunas (só na vitrine)
+        type: select
+        options:
+          values: [{value: '3', label: 3 colunas}, {value: '4', label: 4 colunas}]
+        default: '3'
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: fotos
+        label: Fotos
+        type: object
+        description: 'Adicione, mova ou exclua fotos. Qualquer proporção: o site enquadra tudo em 4:5 automaticamente.'
+        fields:
+        - name: imagem
+          label: Foto
+          type: image
+          options:
+            media: fotos
+        - name: alt
+          label: Descrição da foto (acessibilidade e Google)
+          type: string
+        - name: foco
+          label: Parte da foto que aparece (foco)
+          type: select
+          description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+          options:
+            values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                  acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {
+                value: 50% 55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50%
+                  90%, label: Quase base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100%
+                  50%, label: Direita}]
+          default: 50% 50%
+        - name: legenda
+          label: Legenda
+          type: string
+        list: true
+      - name: categorias
+        label: Categorias com ícone (opcional)
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: titulo
+          label: Nome
+          type: string
+        - name: subtitulo
+          label: Subtítulo
+          type: string
+        list: true
+      - name: botao
+        label: Botão
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+      - name: nota
+        label: Frase embaixo do botão
+        type: string
+    - name: ceos
+      label: Quem está à frente (CEOs)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: imagem
+        label: Foto principal
+        type: image
+        options:
+          media: fotos
+      - name: alt
+        label: Descrição da foto principal
+        type: string
+      - name: foco
+        label: Parte da foto que aparece (foco)
+        type: select
+        description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+        options:
+          values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {value: 50%
+                55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50% 90%, label: Quase
+                base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100% 50%, label: Direita}]
+        default: 50% 50%
+      - name: imagem2
+        label: Foto pequena
+        type: image
+        options:
+          media: fotos
+      - name: alt2
+        label: Descrição da foto pequena
+        type: string
+      - name: foco2
+        label: Foco da foto pequena
+        type: select
+        description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+        options:
+          values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {value: 50%
+                55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50% 90%, label: Quase
+                base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100% 50%, label: Direita}]
+        default: 50% 50%
+      - name: chip_icone
+        label: Ícone do selinho
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: chip_texto
+        label: 'Selinho (ex.: Paixão por inovação)'
+        type: string
+      - name: placa_nome
+        label: Nome na placa
+        type: string
+      - name: placa_texto
+        label: Texto da placa
+        type: string
+      - name: eyebrow
+        label: Chamada pequena
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: destaque
+        label: Parte do título em dourado
+        type: string
+      - name: cargo_icone
+        label: Ícone do cargo
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: cargo
+        label: Cargo
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+        description: Use **negrito**.
+      - name: destaques
+        label: Caixinhas de destaque
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: texto
+          label: Texto
+          type: string
+        list: true
+      - name: botao
+        label: Botão
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+    - name: passos
+      label: Passo a passo
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: passos
+        label: Passos (numerados automaticamente)
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: string
+        list: true
+    - name: duvidas
+      label: Perguntas frequentes
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: itens
+        label: Perguntas
+        type: object
+        fields:
+        - name: pergunta
+          label: Pergunta
+          type: string
+        - name: resposta
+          label: Resposta
+          type: text
+          description: 'Use **negrito** e [texto](whatsapp:celular). Opções de link: whatsapp:geral, whatsapp:celular, whatsapp:reparo, whatsapp:acessorio, whatsapp:capinha, instagram:, maps:, waze:'
+        list: true
+    - name: contato
+      label: Endereço, horário e mapa
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: cabecalho
+        label: Título da seção
+        type: object
+        fields:
+        - name: eyebrow
+          label: Chamada pequena (acima do título)
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: destaque
+          label: Parte do título em dourado
+          type: string
+        - name: titulo_fim
+          label: Final do título (depois do dourado)
+          type: string
+        - name: texto
+          label: Texto de apoio
+          type: text
+          description: Use **negrito** e [texto do link](whatsapp:celular).
+      - name: imagem
+        label: Foto da fachada
+        type: image
+        options:
+          media: fotos
+      - name: alt
+        label: Descrição da foto
+        type: string
+      - name: foco
+        label: Parte da foto que aparece (foco)
+        type: select
+        description: Como a foto é enquadrada no formato 4:5. Use "Topo" para mostrar mais a parte de cima.
+        options:
+          values: [{value: 50% 0%, label: Topo}, {value: 50% 10%, label: Quase topo}, {value: 50% 20%, label: Parte de cima}, {value: 50% 25%, label: Parte de cima (25%)}, {value: 50% 30%, label: Um pouco
+                acima (30%)}, {value: 50% 35%, label: Um pouco acima (35%)}, {value: 50% 40%, label: Pouco acima (40%)}, {value: 50% 45%, label: Pouco acima (45%)}, {value: 50% 50%, label: Centro}, {value: 50%
+                55%, label: Pouco abaixo (55%)}, {value: 50% 60%, label: Abaixo (60%)}, {value: 50% 70%, label: Parte de baixo (70%)}, {value: 50% 75%, label: Parte de baixo (75%)}, {value: 50% 90%, label: Quase
+                base}, {value: 50% 100%, label: Base}, {value: 0% 50%, label: Esquerda}, {value: 25% 50%, label: Centro-esquerda}, {value: 75% 50%, label: Centro-direita}, {value: 100% 50%, label: Direita}]
+        default: 50% 50%
+      - name: selo_icone
+        label: Ícone do selo
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: selo_texto
+        label: Selo sobre a foto
+        type: string
+      - name: horarios
+        label: Horários
+        type: object
+        description: O selo "Aberto agora" usa estes horários.
+        fields:
+        - name: rotulo
+          label: 'Dia(s) (ex.: Segunda a sexta)'
+          type: string
+        - name: horario
+          label: 'Texto do horário (ex.: 07:30 às 17:30 ou Fechado)'
+          type: string
+        - name: dias
+          label: Dias da semana em números
+          type: string
+          description: '0=domingo, 1=segunda ... 6=sábado. Ex.: 1,2,3,4,5'
+        - name: abre
+          label: Abre às (HH:MM, vazio = fechado)
+          type: string
+        - name: fecha
+          label: Fecha às (HH:MM)
+          type: string
+        list: true
+      - name: contatos
+        label: Contatos
+        type: object
+        fields:
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: rotulo
+          label: Rótulo
+          type: string
+        - name: texto
+          label: Texto exibido
+          type: string
+        - name: acao
+          label: Para onde vai
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se "Outro link")
+          type: string
+        list: true
+      - name: botoes_rota
+        label: Botões de rota (Maps, Waze)
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+      - name: mostrar_mapa
+        label: Mostrar o mapa
+        type: boolean
+        default: true
+      - name: mapa_titulo
+        label: 'Cartão do mapa: título'
+        type: string
+      - name: mapa_subtitulo
+        label: 'Cartão do mapa: subtítulo'
+        type: string
+      - name: mapa_links
+        label: Links sobre o mapa
+        type: object
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+    - name: chamada_final
+      label: Chamada final (CTA)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: logo
+        label: Logo
+        type: image
+        options:
+          media: imagens
+      - name: logo_alt
+        label: Descrição do logo
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: destaque
+        label: Parte do título em dourado
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+      - name: botoes
+        label: Botões
+        type: object
+        description: Arraste para mudar a ordem. Use o lixo para excluir.
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+    - name: texto
+      label: Bloco de texto (novo)
+      fields:
+      - name: id
+        label: Âncora da seção (para o menu)
+        type: string
+        description: 'Sem espaços nem acentos. Ex.: celulares. O menu aponta para #celulares.'
+      - name: fundo
+        label: Fundo da seção
+        type: select
+        options:
+          values: [{value: padrao, label: Escuro (padrão)}, {value: azul, label: Escuro com degradê}, {value: dourado, label: Dourado}]
+        default: padrao
+      - name: eyebrow
+        label: Chamada pequena
+        type: string
+      - name: titulo
+        label: Título
+        type: string
+      - name: destaque
+        label: Parte do título em dourado
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+        description: Use **negrito**.
+      - name: botoes
+        label: Botões
+        type: object
+        description: Arraste para mudar a ordem. Use o lixo para excluir.
+        fields:
+        - name: texto
+          label: Texto do botão
+          type: string
+        - name: icone
+          label: Ícone
+          type: select
+          options:
+            values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+                label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
+                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
+              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
+              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
+                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
+              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
+                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
+              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
+                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
+                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+        - name: acao
+          label: O que o botão faz
+          type: select
+          options:
+            values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de
+                  reparo'}, {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps,
+                label: Google Maps}, {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+          default: whatsapp_geral
+        - name: url
+          label: Link (só se escolher "Outro link")
+          type: string
+          description: 'Ex.: https://... ou #contato'
+        - name: estilo
+          label: Estilo
+          type: select
+          options:
+            values: [{value: padrao, label: Dourado cheio}, {value: contorno, label: Contorno}, {value: branco, label: Branco}, {value: escuro, label: Escuro}, {value: waze, label: Azul do Waze}]
+          default: padrao
+        list: true
+    - name: divisor
+      label: Linha de circuito (divisor)
+      fields:
+      - name: nota_interna
+        label: Anotação (não aparece no site)
+        type: string
+    description: Cada item é uma seção do site, na ordem em que aparece. Use "Adicionar" para criar uma seção nova, arraste para mover e exclua o que não quiser.
+  - name: rodape
+    label: Rodapé
+    type: object
+    fields:
+    - name: descricao
+      label: Descrição
+      type: text
+    - name: atendimento
+      label: Linhas de atendimento
+      type: string
+      list: true
+    - name: mostrar_telefone
+      label: Mostrar telefone no rodapé
+      type: boolean
+      default: true
+    - name: redes
+      label: Redes sociais
+      type: object
+      fields:
+      - name: icone
+        label: Ícone
+        type: select
+        options:
+          values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
+              label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
+                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
+              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
+              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
+              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
+                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
+            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
+              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
+            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
+            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
+            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+      - name: texto
+        label: Texto
+        type: string
+      - name: acao
+        label: Para onde vai
+        type: select
+        options:
+          values: [{value: whatsapp_geral, label: 'WhatsApp: atendimento geral'}, {value: whatsapp_celular, label: 'WhatsApp: comprar celular'}, {value: whatsapp_reparo, label: 'WhatsApp: orçamento de reparo'},
+            {value: whatsapp_acessorio, label: 'WhatsApp: acessórios'}, {value: whatsapp_capinha, label: 'WhatsApp: capinhas'}, {value: instagram, label: Instagram}, {value: google_maps, label: Google Maps},
+            {value: waze, label: Waze}, {value: telefone, label: Ligar para o telefone}, {value: outro, label: Outro link (preencha o campo "Link")}]
+        default: instagram
+      - name: url
+        label: Link (só se "Outro link")
+        type: string
+      list: true
+    - name: copyright
+      label: Direitos autorais
+      type: string
+      description: Use {ano} para o ano atual.
+    - name: lema
+      label: Frase do canto direito
+      type: string
+- name: config
+  label: Configurações gerais (logos, contato, mensagens, Google)
+  type: file
+  path: content/config.json
+  format: json
+  fields:
+  - name: marca
+    label: Marca e logos
+    type: object
+    fields:
+    - name: nome
+      label: Nome da empresa
+      type: string
+    - name: slogan
+      label: Slogan
+      type: string
+    - name: logo_horizontal
+      label: Logo horizontal
+      type: image
+      options:
+        media: imagens
+    - name: logo_vertical
+      label: Logo vertical
+      type: image
+      options:
+        media: imagens
+    - name: simbolo
+      label: Símbolo (pino do mapa, painel e abertura)
+      type: image
+      options:
+        media: imagens
+    - name: fundadoras
+      label: Fundadoras (para o Google)
+      type: object
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+      - name: cargo
+        label: Cargo
+        type: string
+      list: true
+  - name: contato
+    label: Contato
+    type: object
+    fields:
+    - name: whatsapp
+      label: WhatsApp com país e DDD (só números)
+      type: string
+      description: 'Ex.: 5597984234208'
+    - name: telefone_exibido
+      label: Telefone como aparece
+      type: string
+    - name: instagram_usuario
+      label: Usuário do Instagram (sem @)
+      type: string
+    - name: instagram_url
+      label: Link do Instagram
+      type: string
+  - name: mensagens
+    label: Mensagens prontas do WhatsApp
+    type: object
+    description: Texto que já vem escrito quando o cliente clica nos botões.
+    fields:
+    - name: geral
+      label: Atendimento geral
+      type: text
+    - name: celular
+      label: Comprar celular
+      type: text
+    - name: reparo
+      label: Orçamento de reparo
+      type: text
+    - name: acessorio
+      label: Acessórios
+      type: text
+    - name: capinha
+      label: Capinhas
+      type: text
+  - name: endereco
+    label: Endereço e mapa
+    type: object
+    fields:
+    - name: linha1
+      label: Rua e número
+      type: string
+    - name: linha2
+      label: Bairro / cidade
+      type: string
+    - name: busca_mapa
+      label: Texto de busca no Google Maps
+      type: string
+      description: Quanto mais completo (rua, bairro, cidade, estado), mais exato o pino.
+    - name: busca_waze
+      label: Texto de busca no Waze
+      type: string
+    - name: fuso
+      label: Fuso horário (horas em relação ao UTC)
+      type: number
+      description: Brasília = -3, Amazonas = -4, Acre = -5.
+  - name: seo
+    label: Google e compartilhamento do link
+    type: object
+    fields:
+    - name: titulo
+      label: Título da aba e do Google
+      type: string
+    - name: descricao
+      label: Descrição para o Google
+      type: text
+    - name: descricao_compartilhar
+      label: Descrição ao compartilhar o link
+      type: text
+    - name: descricao_curta
+      label: Descrição curta (Twitter)
+      type: text
+    - name: imagem_compartilhar
+      label: Imagem que aparece ao compartilhar o link (1200x630)
+      type: image
+      options:
+        media: imagens
+    - name: imagem_compartilhar_alt
+      label: Descrição dessa imagem
+      type: string
+    - name: imagem_loja
+      label: Foto da loja para o Google
+      type: image
+      options:
+        media: fotos
+    - name: descricao_loja
+      label: Descrição da loja para o Google
+      type: text
+    - name: cor_tema
+      label: Cor da barra do navegador no celular
+      type: string
+      description: 'Ex.: #09090A'
+  - name: cores
+    label: Cores (opcional)
+    type: object
+    fields:
+    - name: destaque
+      label: Dourado principal
+      type: string
+      description: 'Ex.: #D4A24C. Deixe vazio para manter o padrão.'
+    - name: destaque_claro
+      label: Dourado claro
+      type: string
+    - name: fundo
+      label: Fundo principal
+      type: string
+    - name: fundo_2
+      label: Fundo secundário
+      type: string
+    - name: texto
+      label: Cor do texto
+      type: string
+  - name: extras
+    label: Extras
+    type: object
+    fields:
+    - name: mostrar_intro
+      label: Mostrar animação de abertura
+      type: boolean
+      default: true
+    - name: mostrar_botao_whatsapp_flutuante
+      label: Mostrar botão flutuante do WhatsApp
+      type: boolean
+      default: true
+    - name: mostrar_linhas_circuito
+      label: Mostrar linhas de circuito nas laterais
+      type: boolean
+      default: true

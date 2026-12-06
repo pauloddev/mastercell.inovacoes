@@ -23,13 +23,14 @@ const SITE_URL = (
 
 import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { render } from "./render.mjs";
 
 const ROOT = process.cwd();
 const OUT = join(ROOT, "dist");
 
 // Arquivos e pastas públicos do site
 const PUBLIC = [
-  "index.html", "404.html", "assets", "robots.txt", "sitemap.xml", "site.webmanifest",
+  "404.html", "assets", "robots.txt", "sitemap.xml", "site.webmanifest",
   "favicon.ico", "favicon.svg", "favicon-16x16.png", "favicon-32x32.png", "apple-touch-icon.png",
   "icon-192.png", "icon-512.png", "og-image.jpg",
 ];
@@ -40,6 +41,9 @@ for (const item of PUBLIC) {
   if (existsSync(join(ROOT, item))) cpSync(join(ROOT, item), join(OUT, item), { recursive: true });
   else if (item === "og-image.jpg") console.warn("[seo] AVISO: og-image.jpg ainda não existe (crie em 1200x630 px na raiz).");
 }
+
+// Gera o index.html a partir de content/*.json (painel Pages CMS)
+await render(OUT);
 
 // Troca o marcador pela URL real nos arquivos de texto
 const today = new Date().toISOString().slice(0, 10);

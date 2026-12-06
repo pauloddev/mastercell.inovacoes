@@ -1,0 +1,785 @@
+{
+  "topo": {
+    "botao": {
+      "texto": "Chamar no WhatsApp",
+      "icone": "i-chat",
+      "acao": "whatsapp_geral",
+      "url": "",
+      "estilo": "padrao"
+    }
+  },
+  "menu": [
+    {
+      "texto": "Atendimento",
+      "link": "#atendimento",
+      "texto_barra": ""
+    },
+    {
+      "texto": "Capinhas em destaque",
+      "link": "#capinhas",
+      "texto_barra": "Destaque"
+    },
+    {
+      "texto": "Assistência técnica",
+      "link": "#assistencia",
+      "texto_barra": "Assistência"
+    },
+    {
+      "texto": "Celulares",
+      "link": "#celulares",
+      "texto_barra": "Celulares"
+    },
+    {
+      "texto": "Acessórios",
+      "link": "#acessorios",
+      "texto_barra": "Acessórios"
+    },
+    {
+      "texto": "Clientes",
+      "link": "#clientes",
+      "texto_barra": "Clientes"
+    },
+    {
+      "texto": "Quem está à frente",
+      "link": "#ceo",
+      "texto_barra": ""
+    },
+    {
+      "texto": "Endereço e horário",
+      "link": "#contato",
+      "texto_barra": "Contato"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "hero",
+      "id": "",
+      "eyebrow_prefixo": "Assistência técnica e",
+      "eyebrow": "venda de aparelhos",
+      "titulo": "Sua compra inteligente",
+      "titulo_linha2": "está na Master Cell.",
+      "subtitulo": "O melhor custo-benefício em **celulares novos e seminovos**, acessórios e **assistência técnica especializada** para iPhone e Android.",
+      "botoes": [
+        {
+          "texto": "Quero um celular",
+          "icone": "i-cart",
+          "acao": "whatsapp_celular",
+          "url": "",
+          "estilo": "padrao"
+        },
+        {
+          "texto": "Orçar meu reparo",
+          "icone": "i-tool",
+          "acao": "whatsapp_reparo",
+          "url": "",
+          "estilo": "contorno"
+        }
+      ],
+      "selos": [
+        {
+          "icone": "i-shield",
+          "negrito": "Garantia",
+          "texto": "da loja"
+        },
+        {
+          "icone": "i-tool",
+          "negrito": "iPhone",
+          "texto": "e Android"
+        },
+        {
+          "icone": "i-clock",
+          "negrito": "Seg. a sáb.",
+          "texto": "7h30 às 17h30"
+        }
+      ],
+      "mostrar_painel": true,
+      "painel": {
+        "titulo": "Master Cell · Bancada 01",
+        "etiqueta": "Diagnóstico",
+        "linhas": [
+          {
+            "rotulo": "Tela",
+            "status": "OK"
+          },
+          {
+            "rotulo": "Bateria",
+            "status": "OK"
+          },
+          {
+            "rotulo": "Placa",
+            "status": "OK"
+          },
+          {
+            "rotulo": "Conector",
+            "status": "OK"
+          }
+        ],
+        "status_rotulo": "Status do aparelho",
+        "status_valor": "Pronto para retirada"
+      }
+    },
+    {
+      "tipo": "faixa",
+      "itens": [
+        "Celulares novos e seminovos",
+        "iPhone e Android",
+        "Seminovos com garantia",
+        "Troca de tela",
+        "Troca de bateria",
+        "Reparo em placa",
+        "Capinhas",
+        "Películas",
+        "Fones e headsets",
+        "Caixas de som",
+        "Carregadores e cabos",
+        "Smartwatch"
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "id": "atendimento",
+      "fundo": "azul",
+      "cabecalho": {
+        "eyebrow": "Atendimento rápido",
+        "titulo": "Do que você precisa",
+        "destaque": "hoje?",
+        "texto": "Escolha o assunto e a conversa já chega no WhatsApp com a mensagem pronta. É só mandar."
+      },
+      "cartoes": [
+        {
+          "icone": "i-cart",
+          "titulo": "Comprar um celular",
+          "texto": "Novos, seminovos e recondicionados.",
+          "rotulo": "Chamar no WhatsApp",
+          "acao": "whatsapp_celular",
+          "url": ""
+        },
+        {
+          "icone": "i-tool",
+          "titulo": "Orçamento de reparo",
+          "texto": "Mande o modelo e o defeito do aparelho.",
+          "rotulo": "Chamar no WhatsApp",
+          "acao": "whatsapp_reparo",
+          "url": ""
+        },
+        {
+          "icone": "i-earbuds",
+          "titulo": "Acessórios",
+          "texto": "Películas, capinhas, fones, cabos e mais.",
+          "rotulo": "Chamar no WhatsApp",
+          "acao": "whatsapp_acessorio",
+          "url": ""
+        },
+        {
+          "icone": "i-cam",
+          "titulo": "Novidades no Instagram",
+          "texto": "Lançamentos e ofertas da semana.",
+          "rotulo": "Ver @mastercell_inovacoes",
+          "acao": "instagram",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "tipo": "video",
+      "id": "capinhas",
+      "fundo": "dourado",
+      "video": "/assets/video/capinhas.mp4",
+      "capa": "/assets/video/capinhas-poster.webp",
+      "descricao_video": "Vídeo: capinhas de silicone para iPhone em azul, cinza, branco, rosa-pink e preto, uma para cada dia da semana",
+      "etiqueta_ao_vivo": "Ao vivo da loja",
+      "etiqueta_tema": "Capinhas",
+      "texto_ativar_som": "Ativar som",
+      "texto_desativar_som": "Desativar som",
+      "eyebrow": "Em destaque",
+      "titulo": "Uma capinha para cada",
+      "destaque": "dia da semana.",
+      "texto": "Capinhas de silicone com toque macio e proteção de câmera, em várias cores e para vários modelos de iPhone e Android. Escolha a sua (ou a da semana inteira).",
+      "botoes": [
+        {
+          "texto": "Quero minha capinha",
+          "icone": "i-case",
+          "acao": "whatsapp_capinha",
+          "url": "",
+          "estilo": "padrao"
+        },
+        {
+          "texto": "Ver mais cores",
+          "icone": "i-cam",
+          "acao": "instagram",
+          "url": "",
+          "estilo": "branco"
+        }
+      ]
+    },
+    {
+      "tipo": "assistencia",
+      "id": "assistencia",
+      "fundo": "padrao",
+      "imagem": "/assets/fotos/tecnico.webp",
+      "alt": "Técnico da Master Cell no microscópio da bancada, fazendo reparo na placa de um celular, com o letreiro iluminado da loja ao fundo",
+      "foco": "50% 50%",
+      "cabecalho": {
+        "eyebrow": "Assistência técnica especializada",
+        "titulo": "Diagnóstico preciso,",
+        "destaque": "reparo de verdade.",
+        "texto": "Bancada com microscópio e ferramentas de precisão para iPhone e Android. Você sabe o valor e o prazo antes de qualquer serviço."
+      },
+      "servicos": [
+        {
+          "icone": "i-screen",
+          "titulo": "Troca de tela"
+        },
+        {
+          "icone": "i-battery",
+          "titulo": "Troca de bateria"
+        },
+        {
+          "icone": "i-plug",
+          "titulo": "Conector de carga"
+        },
+        {
+          "icone": "i-chip",
+          "titulo": "Reparo em placa"
+        },
+        {
+          "icone": "i-micro",
+          "titulo": "Microssolda"
+        },
+        {
+          "icone": "i-drop",
+          "titulo": "Celular molhado"
+        },
+        {
+          "icone": "i-lens",
+          "titulo": "Câmera e lentes"
+        },
+        {
+          "icone": "i-back",
+          "titulo": "Tampa traseira"
+        },
+        {
+          "icone": "i-sound",
+          "titulo": "Áudio e microfone"
+        },
+        {
+          "icone": "i-btns",
+          "titulo": "Botões e sensores"
+        },
+        {
+          "icone": "i-code",
+          "titulo": "Software e atualização"
+        },
+        {
+          "icone": "i-cloud",
+          "titulo": "Backup de dados"
+        }
+      ],
+      "botao": {
+        "texto": "Pedir orçamento",
+        "icone": "i-tool",
+        "acao": "whatsapp_reparo",
+        "url": "",
+        "estilo": "padrao"
+      },
+      "nota": "Mande o modelo e o defeito no WhatsApp. Se puder, junte uma foto."
+    },
+    {
+      "tipo": "divisor"
+    },
+    {
+      "tipo": "foto_texto",
+      "id": "celulares",
+      "fundo": "azul",
+      "imagem": "/assets/fotos/celulares.webp",
+      "alt": "Jhenify Sampaio sorrindo com duas caixas de iPhone nas mãos, atrás de uma fileira de iPhones expostos, com o letreiro da Master Cell na parede",
+      "foco": "50% 40%",
+      "selo_icone": "i-phone2",
+      "selo_texto": "Novos, seminovos e recondicionados",
+      "eyebrow": "Celulares novos e seminovos",
+      "titulo": "O seu celular novo",
+      "destaque": "está aqui.",
+      "texto": "iPhone, Samsung, Realme, Xiaomi, Tecno e mais. Aparelhos novos e lacrados, além de **seminovos e recondicionados revisados**, com o melhor custo-benefício.",
+      "checks": [
+        "**iPhone** e Android",
+        "Seminovos **revisados**",
+        "Aparelhos **novos e lacrados**",
+        "Seminovos **com garantia** da loja"
+      ],
+      "botao": {
+        "texto": "Quero um celular",
+        "icone": "i-cart",
+        "acao": "whatsapp_celular",
+        "url": "",
+        "estilo": "padrao"
+      },
+      "vitrine_titulo": "Na vitrine",
+      "vitrine_destaque": "da Master Cell",
+      "vitrine": [
+        {
+          "imagem": "/assets/fotos/cel-a17.webp",
+          "alt": "Samsung Galaxy A17 preto em pé ao lado da caixa, na frente do letreiro da Master Cell",
+          "foco": "50% 50%"
+        },
+        {
+          "imagem": "/assets/fotos/cel-note60x-v.webp",
+          "alt": "Realme Note 60X verde-água em pé ao lado da caixa laranja",
+          "foco": "50% 50%"
+        },
+        {
+          "imagem": "/assets/fotos/cel-redmia5.webp",
+          "alt": "Xiaomi Redmi A5 dourado em pé ao lado da caixa vermelha",
+          "foco": "50% 50%"
+        },
+        {
+          "imagem": "/assets/fotos/cel-iphone.webp",
+          "alt": "Dois iPhones, um verde e um preto, em suportes na frente do letreiro da Master Cell",
+          "foco": "50% 50%"
+        },
+        {
+          "imagem": "/assets/fotos/cel-note60x.webp",
+          "alt": "Realme Note 60X cinza em pé ao lado da caixa amarela",
+          "foco": "50% 50%"
+        },
+        {
+          "imagem": "/assets/fotos/cel-redmi15c.webp",
+          "alt": "Xiaomi Redmi 15C azul em pé ao lado da caixa vermelha",
+          "foco": "50% 50%"
+        }
+      ],
+      "botao_vitrine": {
+        "texto": "Consultar modelos e valores",
+        "icone": "i-chat",
+        "acao": "whatsapp_celular",
+        "url": "",
+        "estilo": "contorno"
+      },
+      "nota_vitrine": "Disponibilidade, modelos e condições variam conforme o estoque."
+    },
+    {
+      "tipo": "galeria",
+      "id": "acessorios",
+      "fundo": "padrao",
+      "estilo": "vitrine",
+      "cabecalho": {
+        "eyebrow": "Acessórios e eletrônicos",
+        "titulo": "Tudo para o seu celular",
+        "destaque": "em um só lugar.",
+        "texto": "Películas, capinhas, caixas de som, carregadores, cabos, fones de ouvido e headsets, com produtos selecionados e preço justo."
+      },
+      "fotos": [
+        {
+          "imagem": "/assets/fotos/ac-magnipods.webp",
+          "alt": "Fone sem fio Hrebos MagniPods EB-802 com o estojo preto aberto ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        },
+        {
+          "imagem": "/assets/fotos/ac-jbl.webp",
+          "alt": "Headphone JBL WLY-510 preto com cancelamento de ruído, ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        },
+        {
+          "imagem": "/assets/fotos/ac-illumistick.webp",
+          "alt": "Bastão de luz Hrebos IllumiStick SU-114 com suporte para celular, ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        },
+        {
+          "imagem": "/assets/fotos/ac-luzselfie.webp",
+          "alt": "Luz de selfie Hrebos IF-296 RGB e magnética, com o clipe, ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        },
+        {
+          "imagem": "/assets/fotos/ac-powerbank.webp",
+          "alt": "Carregador portátil Hrebos NexaVolt de 10000 mAh laranja, ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        },
+        {
+          "imagem": "/assets/fotos/ac-caelummic.webp",
+          "alt": "Microfone sem fio Hrebos CaelumMic MF-105 no estojo aberto, ao lado da caixa",
+          "foco": "50% 50%",
+          "legenda": ""
+        }
+      ],
+      "categorias": [
+        {
+          "icone": "i-film",
+          "titulo": "Películas",
+          "subtitulo": "vidro e hidrogel"
+        },
+        {
+          "icone": "i-case",
+          "titulo": "Capinhas",
+          "subtitulo": "vários modelos"
+        },
+        {
+          "icone": "i-speaker",
+          "titulo": "Caixas de som",
+          "subtitulo": "portáteis"
+        },
+        {
+          "icone": "i-charger",
+          "titulo": "Carregadores",
+          "subtitulo": "turbo e originais"
+        },
+        {
+          "icone": "i-cable",
+          "titulo": "Cabos",
+          "subtitulo": "USB-C e Lightning"
+        },
+        {
+          "icone": "i-earbuds",
+          "titulo": "Fones",
+          "subtitulo": "com e sem fio"
+        },
+        {
+          "icone": "i-headmic",
+          "titulo": "Headsets",
+          "subtitulo": "para jogos e chamadas"
+        },
+        {
+          "icone": "i-watch",
+          "titulo": "Smartwatch",
+          "subtitulo": "e pulseiras"
+        },
+        {
+          "icone": "i-phone2",
+          "titulo": "Celulares",
+          "subtitulo": "Android e iPhone"
+        },
+        {
+          "icone": "i-plus",
+          "titulo": "E muito mais",
+          "subtitulo": "eletrônicos do dia a dia"
+        }
+      ],
+      "botao": {
+        "texto": "Consultar um acessório",
+        "icone": "i-chat",
+        "acao": "whatsapp_acessorio",
+        "url": "",
+        "estilo": "padrao"
+      },
+      "nota": "Disponibilidade, modelos e cores variam conforme o estoque."
+    },
+    {
+      "tipo": "divisor"
+    },
+    {
+      "tipo": "galeria",
+      "id": "clientes",
+      "fundo": "azul",
+      "estilo": "clientes",
+      "cabecalho": {
+        "eyebrow": "Clientes satisfeitos",
+        "titulo": "Celular novo na mão,",
+        "destaque": "sorriso no rosto.",
+        "texto": "Nosso maior orgulho é ver cada cliente sair satisfeito. Obrigado pela preferência!"
+      },
+      "fotos": [
+        {
+          "imagem": "/assets/fotos/cli-1.webp",
+          "alt": "Cliente segurando a caixa do Redmi Note 13 Pro em frente à parede de capinhas da loja",
+          "foco": "50% 30%",
+          "legenda": "Redmi Note 13 Pro na mão"
+        },
+        {
+          "imagem": "/assets/fotos/cli-2.webp",
+          "alt": "Cliente sorrindo com a caixa do iPhone rosa e a sacola preta e dourada da Master Cell",
+          "foco": "50% 35%",
+          "legenda": "iPhone novo e sacola Master Cell"
+        },
+        {
+          "imagem": "/assets/fotos/cli-3.webp",
+          "alt": "Cliente com o iPhone 13 novo na mão em frente às capinhas da loja",
+          "foco": "50% 30%",
+          "legenda": "iPhone 13 novinho"
+        },
+        {
+          "imagem": "/assets/fotos/cli-4.webp",
+          "alt": "Cliente segurando a sacola da Master Cell e a caixa amarela do POCO C71",
+          "foco": "50% 30%",
+          "legenda": "POCO C71 garantido"
+        },
+        {
+          "imagem": "/assets/fotos/cli-5.webp",
+          "alt": "Cliente sorrindo com a sacola da Master Cell depois de comprar o iPhone 14",
+          "foco": "50% 35%",
+          "legenda": "iPhone 14 conquistado"
+        },
+        {
+          "imagem": "/assets/fotos/cli-6.webp",
+          "alt": "Cliente segurando a caixa amarela do Realme Note 60 na loja",
+          "foco": "50% 30%",
+          "legenda": "Realme Note 60 na mão"
+        }
+      ],
+      "categorias": [],
+      "botao": {
+        "texto": "Ver mais no @mastercell_inovacoes",
+        "icone": "i-cam",
+        "acao": "instagram",
+        "url": "",
+        "estilo": "contorno"
+      },
+      "nota": ""
+    },
+    {
+      "tipo": "ceos",
+      "id": "ceo",
+      "fundo": "dourado",
+      "imagem": "/assets/fotos/ceos.webp",
+      "alt": "Cauana Monteiro, à esquerda, e Jhenify Sampaio, CEOs da Master Cell, lado a lado em frente a folhagens",
+      "foco": "50% 25%",
+      "imagem2": "/assets/fotos/ceos-balcao.webp",
+      "alt2": "As CEOs da Master Cell sorrindo no balcão durante um atendimento",
+      "foco2": "50% 35%",
+      "chip_icone": "i-rocket",
+      "chip_texto": "Paixão por inovação",
+      "placa_nome": "Cauana & Jhenify",
+      "placa_texto": "CEOs da Master Cell",
+      "eyebrow": "Quem faz acontecer",
+      "titulo": "Prazer, Cauana Monteiro",
+      "destaque": "e Jhenify Sampaio.",
+      "cargo_icone": "i-medal",
+      "cargo": "CEOs e fundadoras da Mastercell Inovações",
+      "texto": "Mais do que empreender, acreditamos no poder de transformar ideias em grandes experiências. Trabalhamos todos os dias para oferecer soluções inteligentes, produtos de qualidade e um atendimento que vai muito além da venda. Nosso propósito é conectar pessoas ao futuro, com confiança, compromisso e inovação.",
+      "destaques": [
+        {
+          "icone": "i-phone2",
+          "texto": "Lançamentos"
+        },
+        {
+          "icone": "i-chip",
+          "texto": "Tecnologia"
+        },
+        {
+          "icone": "i-heart",
+          "texto": "Atendimento"
+        }
+      ],
+      "botao": {
+        "texto": "Falar com a Master Cell",
+        "icone": "i-chat",
+        "acao": "whatsapp_geral",
+        "url": "",
+        "estilo": "escuro"
+      }
+    },
+    {
+      "tipo": "passos",
+      "id": "como-funciona",
+      "fundo": "padrao",
+      "cabecalho": {
+        "eyebrow": "Como funciona",
+        "titulo": "Do defeito ao",
+        "destaque": "celular funcionando",
+        "texto": "",
+        "titulo_fim": "em 4 passos"
+      },
+      "passos": [
+        {
+          "icone": "i-chat",
+          "titulo": "Chame no WhatsApp",
+          "texto": "Conte o modelo e o defeito, ou o celular que você procura."
+        },
+        {
+          "icone": "i-doc",
+          "titulo": "Receba o orçamento",
+          "texto": "Você sabe o valor e o prazo antes de qualquer serviço."
+        },
+        {
+          "icone": "i-micro",
+          "titulo": "Reparo na bancada",
+          "texto": "Diagnóstico e conserto com ferramentas de precisão."
+        },
+        {
+          "icone": "i-check",
+          "titulo": "Retire funcionando",
+          "texto": "Aparelho testado antes de voltar para a sua mão."
+        }
+      ]
+    },
+    {
+      "tipo": "duvidas",
+      "id": "duvidas",
+      "fundo": "padrao",
+      "cabecalho": {
+        "eyebrow": "Dúvidas",
+        "titulo": "Perguntas",
+        "destaque": "frequentes",
+        "texto": "Não achou sua resposta? Chame no WhatsApp."
+      },
+      "itens": [
+        {
+          "pergunta": "Como sei se o celular que eu quero está disponível?",
+          "resposta": "[Chame no WhatsApp](whatsapp:celular) e diga o modelo. A gente confirma estoque, cores, valores e formas de pagamento."
+        },
+        {
+          "pergunta": "Vocês vendem celulares seminovos?",
+          "resposta": "Sim. Além de aparelhos novos e lacrados, a Master Cell vende seminovos e recondicionados revisados, com garantia da própria loja. O prazo da garantia é informado na compra."
+        },
+        {
+          "pergunta": "Como peço um orçamento de reparo?",
+          "resposta": "Mande o modelo do celular e o defeito no [WhatsApp](whatsapp:reparo). Se puder, junte uma foto. A gente responde com o valor e o prazo antes de qualquer serviço."
+        },
+        {
+          "pergunta": "Vocês consertam iPhone e Android?",
+          "resposta": "Sim. A assistência atende iPhone e as principais marcas Android, com troca de tela, bateria, conector de carga, câmera, reparo em placa, microssolda e mais."
+        },
+        {
+          "pergunta": "Quais acessórios vocês têm?",
+          "resposta": "Películas, capinhas, caixas de som, carregadores, cabos, fones de ouvido com e sem fio, headsets, smartwatch e outros eletrônicos. Disponibilidade, modelos e cores variam conforme o estoque."
+        },
+        {
+          "pergunta": "Onde fica a loja e qual o horário?",
+          "resposta": "Na Rua Edmar Herculano, no Centro. Atendemos de segunda a sábado, das 7h30 às 17h30."
+        }
+      ]
+    },
+    {
+      "tipo": "contato",
+      "id": "contato",
+      "fundo": "padrao",
+      "cabecalho": {
+        "eyebrow": "Endereço e horário",
+        "titulo": "Você reconhece",
+        "destaque": "de longe.",
+        "texto": "Procure a fachada amarela e preta com o letreiro Master Cell, na Rua Edmar Herculano, no Centro. Abertos de segunda a sábado."
+      },
+      "imagem": "/assets/fotos/fachada.webp",
+      "alt": "Fachada da Master Cell Inovações com o letreiro dourado, assistência técnica e acessórios, e as duas portas abertas da loja",
+      "foco": "50% 45%",
+      "selo_icone": "i-store",
+      "selo_texto": "Você reconhece de longe",
+      "horarios": [
+        {
+          "rotulo": "Segunda a sexta",
+          "horario": "07:30 às 17:30",
+          "dias": "1,2,3,4,5",
+          "abre": "07:30",
+          "fecha": "17:30"
+        },
+        {
+          "rotulo": "Sábado",
+          "horario": "07:30 às 17:30",
+          "dias": "6",
+          "abre": "07:30",
+          "fecha": "17:30"
+        },
+        {
+          "rotulo": "Domingo",
+          "horario": "Fechado",
+          "dias": "0",
+          "abre": "",
+          "fecha": ""
+        }
+      ],
+      "contatos": [
+        {
+          "icone": "i-chat",
+          "rotulo": "WhatsApp",
+          "texto": "(97) 98423-4208",
+          "acao": "whatsapp_geral",
+          "url": ""
+        },
+        {
+          "icone": "i-phone",
+          "rotulo": "Ligar",
+          "texto": "(97) 98423-4208",
+          "acao": "telefone",
+          "url": ""
+        },
+        {
+          "icone": "i-cam",
+          "rotulo": "Instagram",
+          "texto": "@mastercell_inovacoes",
+          "acao": "instagram",
+          "url": ""
+        }
+      ],
+      "botoes_rota": [
+        {
+          "texto": "Google Maps",
+          "icone": "i-gmaps",
+          "acao": "google_maps",
+          "url": "",
+          "estilo": "padrao"
+        },
+        {
+          "texto": "Waze",
+          "icone": "i-waze",
+          "acao": "waze",
+          "url": "",
+          "estilo": "waze"
+        }
+      ],
+      "mostrar_mapa": true,
+      "mapa_titulo": "Master Cell Inovações",
+      "mapa_subtitulo": "Rua Edmar Herculano · Centro",
+      "mapa_links": [
+        {
+          "texto": "Abrir no Google Maps",
+          "icone": "i-gmaps",
+          "acao": "google_maps",
+          "url": "",
+          "estilo": "padrao"
+        },
+        {
+          "texto": "Abrir no Waze",
+          "icone": "i-waze",
+          "acao": "waze",
+          "url": "",
+          "estilo": "waze"
+        }
+      ]
+    },
+    {
+      "tipo": "chamada_final",
+      "fundo": "dourado",
+      "logo": "/assets/img/logo-v.webp",
+      "logo_alt": "Master Cell Inovações",
+      "titulo": "Sua compra inteligente",
+      "destaque": "está aqui.",
+      "texto": "Celulares novos e seminovos, acessórios e assistência técnica com o melhor custo-benefício. Chame no WhatsApp.",
+      "botoes": [
+        {
+          "texto": "Comprar um celular",
+          "icone": "i-cart",
+          "acao": "whatsapp_celular",
+          "url": "",
+          "estilo": "padrao"
+        },
+        {
+          "texto": "Orçar meu reparo",
+          "icone": "i-tool",
+          "acao": "whatsapp_reparo",
+          "url": "",
+          "estilo": "branco"
+        }
+      ]
+    }
+  ],
+  "rodape": {
+    "descricao": "Assistência técnica e venda de aparelhos. Sua compra inteligente com o melhor custo-benefício está aqui!",
+    "atendimento": [
+      "Segunda a sábado: 07:30 às 17:30",
+      "Domingo: fechado"
+    ],
+    "mostrar_telefone": true,
+    "redes": [
+      {
+        "icone": "i-cam",
+        "texto": "@mastercell_inovacoes",
+        "acao": "instagram",
+        "url": ""
+      }
+    ],
+    "copyright": "© {ano} Master Cell Inovações. Todos os direitos reservados.",
+    "lema": "Celulares · Acessórios · Assistência técnica"
+  }
+}

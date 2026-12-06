@@ -1,0 +1,62 @@
+{
+  "marca": {
+    "nome": "Master Cell Inovações",
+    "slogan": "Sua compra inteligente com o melhor custo-benefício está aqui!",
+    "logo_horizontal": "/assets/img/logo-h.webp",
+    "logo_vertical": "/assets/img/logo-v.webp",
+    "simbolo": "/assets/img/iso.webp",
+    "fundadoras": [
+      {
+        "nome": "Cauana Monteiro",
+        "cargo": "CEO"
+      },
+      {
+        "nome": "Jhenify Sampaio",
+        "cargo": "CEO"
+      }
+    ]
+  },
+  "seo": {
+    "titulo": "Master Cell Inovações | Celulares, acessórios e assistência técnica",
+    "descricao": "Celulares novos e seminovos com garantia, acessórios e assistência técnica para iPhone e Android. De segunda a sábado, das 7h30 às 17h30.",
+    "descricao_compartilhar": "Sua compra inteligente com o melhor custo-benefício está aqui. Celulares novos e seminovos, acessórios e assistência técnica.",
+    "descricao_curta": "Celulares novos e seminovos, acessórios e assistência técnica para iPhone e Android.",
+    "imagem_compartilhar": "/assets/img/og-image.jpg",
+    "imagem_compartilhar_alt": "Logo dourado da Master Cell Inovações sobre fundo preto com linhas de circuito",
+    "imagem_loja": "/assets/fotos/celulares.webp",
+    "descricao_loja": "Assistência técnica e venda de aparelhos: celulares novos, seminovos e recondicionados, acessórios e conserto de iPhone e Android.",
+    "cor_tema": "#09090A"
+  },
+  "contato": {
+    "whatsapp": "5597984234208",
+    "telefone_exibido": "(97) 98423-4208",
+    "instagram_usuario": "mastercell_inovacoes",
+    "instagram_url": "https://www.instagram.com/mastercell_inovacoes/"
+  },
+  "mensagens": {
+    "geral": "Olá, Master Cell! Vim pelo site e quero atendimento.",
+    "celular": "Olá, Master Cell! Vim pelo site e quero comprar um celular. Tenho interesse em: ",
+    "reparo": "Olá, Master Cell! Vim pelo site e quero um orçamento de reparo. Modelo e defeito: ",
+    "acessorio": "Olá, Master Cell! Vim pelo site e quero consultar um acessório: ",
+    "capinha": "Olá, Master Cell! Vim pelo site e quero ver as capinhas. Meu modelo é: "
+  },
+  "endereco": {
+    "linha1": "Rua Edmar Herculano",
+    "linha2": "Centro",
+    "busca_mapa": "Rua Edmar Herculano, Centro",
+    "busca_waze": "Rua Edmar Herculano Centro",
+    "fuso": -4
+  },
+  "cores": {
+    "destaque": "",
+    "destaque_claro": "",
+    "fundo": "",
+    "fundo_2": "",
+    "texto": ""
+  },
+  "extras": {
+    "mostrar_intro": true,
+    "mostrar_botao_whatsapp_flutuante": true,
+    "mostrar_linhas_circuito": true
+  }
+}

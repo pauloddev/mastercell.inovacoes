@@ -802,3 +802,8 @@ h3{font-size:22px;font-weight:700}
 .duo .ceo__plate{left:0;width:53%;box-sizing:border-box;padding:10px 8px;text-align:center}
 .duo .ceo__plate b{font-size:16px}
 .duo .ceo__plate small{font-size:12px}
+
+/* ===== carrossel genérico (painel) ===== */
+.carousel .ccard img{aspect-ratio:4/5}
+.carousel__nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:14px}
+.carousel__nav .dots{margin:0}
