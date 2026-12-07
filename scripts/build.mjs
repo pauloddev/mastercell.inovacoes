@@ -62,7 +62,8 @@ for (const f of ["index.html", "robots.txt", "sitemap.xml"]) {
     if (!existsSync(p)) continue;
     const txt = readFileSync(p, "utf8")
       .replace(/(assets\/style\.css)(?:\?v=[^"]*)?"/g, `$1?v=${v}"`)
-      .replace(/(assets\/script\.js)(?:\?v=[^"]*)?"/g, `$1?v=${v}"`);
+      .replace(/(assets\/script\.js)(?:\?v=[^"]*)?"/g, `$1?v=${v}"`)
+      .replace(/(og-image\.jpg)(?:\?v=[^"]*)?"/g, `$1?v=${v}"`);
     writeFileSync(p, txt);
   }
 }
