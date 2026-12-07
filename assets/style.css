@@ -807,3 +807,7 @@ h3{font-size:22px;font-weight:700}
 .carousel .ccard img{aspect-ratio:4/5}
 .carousel__nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:14px}
 .carousel__nav .dots{margin:0}
+
+/* Selo "Você reconhece de longe": fica dentro da foto, longe do mapa */
+.store__photo .badge-float{bottom:18px}
+@media (max-width:900px){.store__photo:has(.badge-float){margin-bottom:0}}
