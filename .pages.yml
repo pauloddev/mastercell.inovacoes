@@ -54,16 +54,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: acao
         label: O que o botão faz
         type: select
@@ -140,16 +140,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -179,16 +179,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: negrito
           label: Palavra em negrito
           type: string
@@ -277,16 +277,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: titulo
           label: Título
           type: string
@@ -376,16 +376,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -466,16 +466,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: titulo
           label: Serviço
           type: string
@@ -493,16 +493,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -561,16 +561,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: selo_texto
         label: Selo sobre a foto (deixe vazio para não mostrar)
         type: string
@@ -605,16 +605,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -677,16 +677,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -791,16 +791,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: titulo
           label: Nome
           type: string
@@ -821,16 +821,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -907,16 +907,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: chip_texto
         label: 'Selinho (ex.: Paixão por inovação)'
         type: string
@@ -941,16 +941,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: cargo
         label: Cargo
         type: string
@@ -968,16 +968,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: texto
           label: Texto
           type: string
@@ -995,16 +995,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -1066,16 +1066,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: titulo
           label: Título
           type: string
@@ -1185,16 +1185,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: selo_texto
         label: Selo sobre a foto
         type: string
@@ -1230,16 +1230,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: rotulo
           label: Rótulo
           type: string
@@ -1271,16 +1271,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -1323,16 +1323,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -1396,16 +1396,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -1465,16 +1465,16 @@ content:
           options:
             values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
                 label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                  / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {
-                value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película},
-              {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset},
-              {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {
-                value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa},
-              {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt,
-                label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais},
-              {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target,
-                label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play,
-                label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                  / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+              {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+              {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+              {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+                label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar},
+              {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {
+                value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb,
+                label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket,
+                label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow,
+                label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
         - name: acao
           label: O que o botão faz
           type: select
@@ -1526,16 +1526,16 @@ content:
         options:
           values: [{value: i-chat, label: Conversa / WhatsApp}, {value: i-cart, label: Carrinho de compras}, {value: i-tool, label: Ferramenta / reparo}, {value: i-phone2, label: Celular}, {value: i-phone,
               label: Telefone}, {value: i-screen, label: Tela}, {value: i-battery, label: Bateria}, {value: i-plug, label: Conector de carga}, {value: i-chip, label: Chip / placa}, {value: i-micro, label: Microscópio
-                / microssolda}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira}, {value: i-sound, label: Som / áudio}, {value: i-btns,
-              label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha}, {value: i-film, label: Película}, {value: i-charger,
-              label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone}, {value: i-headset, label: Headset}, {value: i-speaker,
-              label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box, label: Caixa / produto novo}, {value: i-renew, label: Renovado
-                / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume},
-            {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock, label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin,
-              label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook}, {value: i-plus, label: Mais}, {value: i-medal, label: Medalha},
-            {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete}, {value: i-target, label: Alvo}, {value: i-users, label: Pessoas},
-            {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta}, {value: i-play, label: Play}, {value: i-pause, label: Pausa},
-            {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
+                / microssolda}, {value: i-search, label: Lupa / diagnóstico}, {value: i-drop, label: Gota / celular molhado}, {value: i-lens, label: Câmera / lente}, {value: i-back, label: Tampa traseira},
+            {value: i-sound, label: Som / áudio}, {value: i-btns, label: Botões e sensores}, {value: i-code, label: Código / software}, {value: i-cloud, label: Nuvem / backup}, {value: i-case, label: Capinha},
+            {value: i-film, label: Película}, {value: i-charger, label: Carregador}, {value: i-cable, label: Cabo}, {value: i-earbuds, label: Fones de ouvido}, {value: i-headmic, label: Headset com microfone},
+            {value: i-headset, label: Headset}, {value: i-speaker, label: Caixa de som}, {value: i-watch, label: Smartwatch}, {value: i-tablet, label: Tablet}, {value: i-game, label: Game}, {value: i-box,
+              label: Caixa / produto novo}, {value: i-renew, label: Renovado / recondicionado}, {value: i-wifi, label: Sem fio}, {value: i-wire, label: Com fio}, {value: i-massage, label: Bem-estar}, {
+              value: i-bottle, label: Garrafa}, {value: i-perfume, label: Perfume}, {value: i-shield, label: Escudo / garantia}, {value: i-lock, label: Cadeado}, {value: i-check, label: Check / ok}, {value: i-clock,
+              label: Relógio}, {value: i-bolt, label: Raio}, {value: i-pin, label: Localização}, {value: i-store, label: Loja}, {value: i-cam, label: Câmera / Instagram}, {value: i-fb, label: Facebook},
+            {value: i-plus, label: Mais}, {value: i-medal, label: Medalha}, {value: i-trophy, label: Troféu}, {value: i-star, label: Estrela}, {value: i-heart, label: Coração}, {value: i-rocket, label: Foguete},
+            {value: i-target, label: Alvo}, {value: i-users, label: Pessoas}, {value: i-doc, label: Documento}, {value: i-swap, label: Troca}, {value: i-cash, label: Dinheiro}, {value: i-arrow, label: Seta},
+            {value: i-play, label: Play}, {value: i-pause, label: Pausa}, {value: i-g, label: Google}, {value: i-gmaps, label: Google Maps}, {value: i-waze, label: Waze}]
       - name: texto
         label: Texto
         type: string

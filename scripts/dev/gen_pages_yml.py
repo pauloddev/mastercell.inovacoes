@@ -10,7 +10,7 @@ D.add_representer(FList, lambda d, data: d.represent_sequence('tag:yaml.org,2002
 D.add_representer(Flow, lambda d, data: d.represent_mapping('tag:yaml.org,2002:map', data, flow_style=True))
 
 ICONS = [('i-chat','Conversa / WhatsApp'),('i-cart','Carrinho de compras'),('i-tool','Ferramenta / reparo'),('i-phone2','Celular'),('i-phone','Telefone'),
- ('i-screen','Tela'),('i-battery','Bateria'),('i-plug','Conector de carga'),('i-chip','Chip / placa'),('i-micro','Microscópio / microssolda'),
+ ('i-screen','Tela'),('i-battery','Bateria'),('i-plug','Conector de carga'),('i-chip','Chip / placa'),('i-micro','Microscópio / microssolda'),('i-search','Lupa / diagnóstico'),
  ('i-drop','Gota / celular molhado'),('i-lens','Câmera / lente'),('i-back','Tampa traseira'),('i-sound','Som / áudio'),('i-btns','Botões e sensores'),
  ('i-code','Código / software'),('i-cloud','Nuvem / backup'),('i-case','Capinha'),('i-film','Película'),('i-charger','Carregador'),('i-cable','Cabo'),
  ('i-earbuds','Fones de ouvido'),('i-headmic','Headset com microfone'),('i-headset','Headset'),('i-speaker','Caixa de som'),('i-watch','Smartwatch'),
