@@ -68,6 +68,24 @@ for (const f of ["index.html", "robots.txt", "sitemap.xml"]) {
   }
 }
 
+// Versão por conteúdo nas imagens e no vídeo: trocou a foto, o endereço muda e o navegador baixa a nova
+{
+  const { createHash } = await import("node:crypto");
+  for (const f of ["index.html", "404.html"]) {
+    const p = join(OUT, f);
+    if (!existsSync(p)) continue;
+    const txt = readFileSync(p, "utf8").replace(
+      /(assets\/(?:fotos|video|img)\/[\w.-]+\.(?:webp|jpe?g|png|mp4|svg))(?=["'\s,)])/g,
+      (m, path) => {
+        const file = join(OUT, path);
+        if (!existsSync(file)) return m;
+        return `${path}?v=${createHash("md5").update(readFileSync(file)).digest("hex").slice(0, 8)}`;
+      },
+    );
+    writeFileSync(p, txt);
+  }
+}
+
 // Minifica o CSS em dist/ (sem dependências: remove comentários e espaços extras)
 {
   const cssPath = join(OUT, "assets", "style.css");
